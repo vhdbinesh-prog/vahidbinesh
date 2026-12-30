@@ -1,0 +1,35 @@
+{
+  "id": "/",
+  "name": "پرامپت‌یار | prmpt yar",
+  "short_name": "پرامپت‌یار",
+  "description": "۱۳۰۰ پرامپت آموزشی و حرفه‌ای در ۵۲ دسته‌بندی تخصصی؛ همیشه یک پرامپت مفید در دستان شما.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#D90429",
+  "background_color": "#D90429",
+  "categories": ["education", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

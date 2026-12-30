@@ -1,0 +1,6 @@
+{
+  "name": "پرامپت‌یار | prmpt yar",
+  "description": "مرجع جامع ۱۳۰۰ پرامپت آموزشی و حرفه‌ای در ۵۲ دسته‌بندی تخصصی با ۸ پرامپت رایگان در هر دسته و نسخه پریمیر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
